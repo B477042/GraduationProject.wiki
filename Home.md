@@ -1,1 +1,4 @@
-Welcome to the GraduationProject wiki!
+# Language
+* 한국어
+* English
+
