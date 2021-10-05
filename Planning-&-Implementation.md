@@ -2,7 +2,7 @@
 # 1. Player
   - [Action](https://github.com/B477042/GraduationProject/wiki/Action)
   - UI
-    - [MiniMap]()
+    - [MiniMap](https://github.com/B477042/GraduationProject/wiki/Mini-Map)
   - [Inventory]()
 
 # 2. Enemy
