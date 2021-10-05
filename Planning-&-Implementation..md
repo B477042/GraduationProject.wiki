@@ -1,6 +1,6 @@
 
 # 1. Player
-  - [Action]()
+  - [Action](https://github.com/B477042/GraduationProject/wiki/Action)
   - UI
     - [MiniMap]()
   - [Inventory]()
