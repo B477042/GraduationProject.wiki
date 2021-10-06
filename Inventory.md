@@ -3,10 +3,10 @@
 게임에서 아이템을 어떻게 저장할지에 대해 분석하고 구현해봤습니다.<br>
 아이템 고유의 ID가 있어야 된다고 생각해서 FName Tag라는 변수를 선언했습니다.<br>
 이 때 UE4의 Tag 시스템을 몰라서 같은 이름의 변수를 만들어버렸습니다. <br>
-나중에 알게 되긴 했지만 그대로 사용하기로 했습니다.<br>
-
+나중에 알게 되긴 했지만 그대로 사용하기로 했습니다.<br><br>
+[Back to Planning & Implementation](https://github.com/B477042/GraduationProject/wiki/Planning-&-Implementation)
  ## 구현
- ### UComponent_Inventory
+ ### UComponent_Inventory.h
 ```c++
 class ESCAPEGAME_API UComponent_Inventory : public UActorComponent
 {
@@ -41,7 +41,7 @@ Inventory 내부에 아이템의 ID로 사용하는 FName Tag 변수를 이용�
 Item에 대한 정보를 얻기 위해 해당 Item을 Weak pointer로 접근하였습니다.<br>
 
 
-### AItemActor 
+### AItemActor.h
 ```c++
 class ESCAPEGAME_API AItemActor : public AActor
 {
