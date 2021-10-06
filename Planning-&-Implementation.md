@@ -6,7 +6,7 @@
   - [Inventory](https://github.com/B477042/GraduationProject/wiki/Inventory)
 
 # 2. Enemy
-  - [Sort]()
+  - [Sort](https://github.com/B477042/GraduationProject/wiki/Enemy-Sort)
   - [AI]()
   - []()
 
