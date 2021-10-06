@@ -3,7 +3,7 @@
   - [Action](https://github.com/B477042/GraduationProject/wiki/Action)
   - UI
     - [MiniMap](https://github.com/B477042/GraduationProject/wiki/Mini-Map)
-  - [Inventory]()
+  - [Inventory](https://github.com/B477042/GraduationProject/wiki/Inventory)
 
 # 2. Enemy
   - [Sort]()
