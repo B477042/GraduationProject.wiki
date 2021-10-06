@@ -7,9 +7,9 @@
 
 # 2. Enemy
   - [Sort](https://github.com/B477042/GraduationProject/wiki/Enemy-Sort)
-  - [AI]()
-  - []()
+  - [AI](https://github.com/B477042/GraduationProject/wiki/AI)
 
 # 3. Game System
-  - [Trap]()
-  - []()
+  - [Trap](https://github.com/B477042/GraduationProject/wiki/Trap)
+  - [Tutorial](https://github.com/B477042/GraduationProject/wiki/Tutorial)
+  - [Skill&Container](https://github.com/B477042/GraduationProject/wiki/Skill&Container)
