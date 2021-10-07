@@ -13,3 +13,4 @@
   ## - [Trap](https://github.com/B477042/GraduationProject/wiki/Trap)
   ## - [Tutorial](https://github.com/B477042/GraduationProject/wiki/Tutorial)
   ## - [Skill&Container](https://github.com/B477042/GraduationProject/wiki/Skill&Container)
+  ## - [Visual](https://github.com/B477042/GraduationProject/wiki/Visual)
