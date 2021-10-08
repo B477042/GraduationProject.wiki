@@ -39,8 +39,12 @@ Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니�
 
 ---
 ## 3.Gunner
-<img src ="https://cdn1.epicgames.com/ue/product/Screenshot/screen01-1920x1080-2c2dbb30d2f739a4e3aeea8dc8934a2f.jpg?resize=1&w=1920" width="800" height="600">
+<img src ="https://cdn1.epicgames.com/ue/product/Screenshot/screen01-1920x1080-2c2dbb30d2f739a4e3aeea8dc8934a2f.jpg?resize=1&w=1920" width="800" height="600"><br>
 ---
+
 ## 4.Boss
+
+
 ---
+
 [Back to Planning & Implementation](https://github.com/B477042/GraduationProject/wiki/Planning-&-Implementation)
