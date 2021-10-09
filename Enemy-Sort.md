@@ -12,6 +12,12 @@ Enemy Character 계열 클래스의 부모 클래스입니다.<br>
 
 ### 구현
 ```c++
+UCLASS()
+class ESCAPEGAME_API AEnemyCharacter : public AGameCharacter
+{
+public:	
+	virtual void Attack() PURE_VIRTUAL(AEnemyCharacter::Attack,);
+}
 ```
 Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니다. 
 
@@ -225,7 +231,12 @@ FRotator AWeapon::CalcRotationForBullet(const FVector& FireDirection)
 
 ## 4.Boss
 <img src="https://cdn1.epicgames.com/ue/product/Screenshot/GideonScreenshot5-1920x1080-360e4432815aa1b5ee7e0d4006d114e1.png?resize=1&w=1920" width ="800" height ="600"><br>
+- 'Paragon'의 Gideon 에셋을 사용했습니다.
+- 텔레포트 패턴을 중심으로 액션을 만드는 것에 집중을 했습니다. 
 
+### 구현시 집중한 점
+
+어떻게 하면 너무 어렵거나 너무 쉽지 않은 패턴을 구성할 수 있을지에 대한 부분을 중점으로 잡았습니다.
 
 
 ---
