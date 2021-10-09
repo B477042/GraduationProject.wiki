@@ -26,6 +26,9 @@ Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니�
 
 <br>
 
+### 구현시 집중한 점
+- Enemy Character들의 공통적인 특성이 될 점이 무엇이 있을지 생각했습니다.
+
 ---
 ## 2.Grunt
 <img src ="https://static.wikia.nocookie.net/paragonthegame/images/4/44/Howitzer_Hardcase_skin.jpg/revision/latest/scale-to-width-down/1000?cb=20160826204912" width="800" height="600" ><br>
