@@ -80,7 +80,8 @@ void AGruntCharacter::FireAttack()
 ## 3.Gunner
 <img src ="https://cdn1.epicgames.com/ue/product/Screenshot/screen01-1920x1080-2c2dbb30d2f739a4e3aeea8dc8934a2f.jpg?resize=1&w=1920" width="800" height="600"><br>
 ---
-<br>
+
+
  - 작업 효율을 개선하기 위해 무기를 C++ 기반을 만들고 BP로 Mesh만 설정하는 방법을 시도했습니다.
  - 비동기 로드를 통해 Gunner의 머테리얼을 불러오고 Weapon도 스폰 시켰습니다.
  - 비동기 로드를 위한 에셋의 주소를 ini 파일로 관리하였습니다.
