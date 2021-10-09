@@ -19,8 +19,8 @@ Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니�
 
 ---
 ## 2.Grunt
-<img src ="https://static.wikia.nocookie.net/paragonthegame/images/4/44/Howitzer_Hardcase_skin.jpg/revision/latest/scale-to-width-down/1000?cb=20160826204912" width="800" height="600" >
-<br>
+<img src ="https://static.wikia.nocookie.net/paragonthegame/images/4/44/Howitzer_Hardcase_skin.jpg/revision/latest/scale-to-width-down/1000?cb=20160826204912" width="800" height="600" ><br>
+
 - 'Paragon'의 캐릭터 'Howitzer'를 이용해 만든 캐릭터입니다.
 - 근접 공격만 할 수 있었지만 개선 작업을 통해 원거리 공격도 가능하게 되었습니다.
 - CSV 파일로 5가지 타입을 작성했습니다. 각 타입에 따라 스텟이 달라지게 표현 했습니다. 
