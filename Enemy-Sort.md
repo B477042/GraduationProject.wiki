@@ -224,7 +224,7 @@ FRotator AWeapon::CalcRotationForBullet(const FVector& FireDirection)
 
 
 ## 4.Boss
-<img src="https://cdn1.epicgames.com/ue/product/Screenshot/GideonScreenshot5-1920x1080-360e4432815aa1b5ee7e0d4006d114e1.png?resize=1&w=1920" width = 800 height - 600><br>
+<img src="https://cdn1.epicgames.com/ue/product/Screenshot/GideonScreenshot5-1920x1080-360e4432815aa1b5ee7e0d4006d114e1.png?resize=1&w=1920" width ="800" height ="600"><br>
 
 
 
