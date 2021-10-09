@@ -7,7 +7,10 @@ Index<br>
 
 ---
 ## 1.EnemyCharacter
-Enemy Character 계열 클래스의 부모 클래스입니다.<br>
+<img src="https://user-images.githubusercontent.com/37619106/136647025-a55994b8-ffc2-452e-97a0-fd18722ce8e1.PNG" width="800" height="600"><br>
+
+- Enemy Character 계열 클래스의 부모 클래스입니다.
+- Enemy Actor들의 공통적인 특성을 선언 했습니다.
 
 
 ### 구현
@@ -21,7 +24,7 @@ public:
 ```
 Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니다. 
 
-<br><br><br>
+<br>
 
 ---
 ## 2.Grunt
