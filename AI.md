@@ -53,20 +53,35 @@ BT가 시작되면 MP의 양부터 체크를 했습니다. MP가 50보다 적다
 중앙의 Selector는 공격 패턴이 성공하면 True를 반환합니다.<br>
 패턴을 실행하지 못 하면 다시 패턴을 정하게 됩니다.<br>
 
-- Pattern 1
+- Pattern 1 : 추격하며 Fire ball
 <img src="https://user-images.githubusercontent.com/37619106/136708105-72977c3b-dcc7-402e-a398-dc69ee54520a.PNG"><br>
+- 직접 플레이어를 추격합니다.<br>
+Teleport를 중심으로 하는 캐릭터지만, 쉬운 패턴이 거릴 수 있게 의도했습니다.
 
-- Pattern 2
+- Pattern 2 : Teleport + Thunder
 <img src="https://user-images.githubusercontent.com/37619106/136708107-b261343e-d323-4fa4-9592-4bca3e772322.PNG"><br>
+ - 플레이어의 주변을 Teleport하며 공격하는 패턴입니다.<br>
+Teleport를 할 때 Player 주변의 범위 중 임의의 좌표로 이동합니다.<br>
+이동하기 전에 해당 좌표에서 수직으로 Ray를 통해 바닥이 있는지 검사를 합니다.<br>
+만약 바닥이 없다면 다시 좌표를 정하게 됩니다.
+ - 50%의 확률로 수직 혹은 수평으로 Thunder를 사용합니다.
 
-- Pattern 3
+- Pattern 3 : Teleport + Fireball
 <img src="https://user-images.githubusercontent.com/37619106/136708108-4ec6846a-5e05-4d43-83f3-082380865f70.PNG"><br>
+ - 플레이어의 주변을 Teleport하며 공격하는 패턴입니다.<br>
+Teleport를 할 때 Player 주변의 범위 중 임의의 좌표로 이동합니다.<br>
+이동하기 전에 해당 좌표에서 수직으로 Ray를 통해 바닥이 있는지 검사를 합니다.<br>
+만약 바닥이 없다면 다시 좌표를 정하게 됩니다.
 
-- Pattern 4
+
+- Pattern 4 : 거리 기반의 혼합 패턴 + Teleport
 <img src="https://user-images.githubusercontent.com/37619106/136708109-6d9d9633-f9cc-4423-bd45-8fca0797e997.PNG"><br>
+- 변칙적인 패턴으로 텔레포트한 위치에서 Player까지의 거리에 따라 다른 공격을 하는 패턴입니다.<br>
+가까우면 Fire ball을 거리가 멀면 Thunder를 사용합니다.
 
 ## 구현시 어려웠던 점
-
+ - 게임의 Ai를 기획하고 만드는 작업이 쉬운 일이 아니라는 것을 깨달았습니다.<br>
+ 어떻게 하면 난이도를 조절할 수 있을지 생각해야 됐습니다. 어떤 값을 중심으로 움직일지 정하는 과정이 시작하기 전에 생각했던 난이도보다 훨씬 높았습니다. 이 과정을 해결하는데 학교의 강의가 많은 도움이 됐습니다. 인공지능의 이론에 대해 배우고 제작을 시작하니 강의를 이해하는데 도움이 됐습니다. 이론을 기반으로 게임을 구현해야 된다는 기본을 다시 한번 확인하는 기회가 됐습니다. 
 
 ---
 
