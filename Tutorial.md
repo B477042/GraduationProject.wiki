@@ -1,6 +1,4 @@
 # About Tutorial
-
-# About Tutorial
 튜토리얼을 만드는 작업이 상당히 어렵게 느껴졌습니다. 기능을 구현하는 것이 어려운 것 보다 어떻게 표현하는게 좋은 방법일지 정하는게  문제였습니다. 어떻게 하면 사용자에게 정보를 잘 전달할 수 있을지 생각을 많이 했습니다.
 
 ## 튜토리얼의 진행 방향성
@@ -18,8 +16,71 @@ UE4의 외부 플러그인으로 Gif를 재생할 수 있게 해주는 툴을 �
 결정적으로 이 플러그인으로 인한 오류가 심각 했습니다. 이 플러그인을 공부하지 않고 사용했기 때문에 일어난 일입니다. VS 디버거로 메모리를 추적할 수 없지만 Nullptr에 접근해서 Crash를 일으켰습니다. 이 단점들로 인해 이 방법도 포기 했습니다.
 
 ## 3안 - 간단한 텍스트 메시지를 만들기
-<img src="">
+<img src="https://user-images.githubusercontent.com/37619106/136709836-77fec534-ea5d-4ec0-832b-740ad8455097.PNG">
+간단한 텍스트 박스를 만들어 그 곳에 필요한 텍스트를 출력하는 방식입니다.<br>
+간단하면서 제가 의도한 플레이 중 실시간으로 정보를 주는 것이 가능하게 됐습니다.<br>
+이 방식의 단점은 제 미적감각입니다. 어떤 색으로 칠하는게 좋을지 감을 못 잡겠습니다.
+
+
+## 작동 원리
+3번을 바꿨지만 작동되는 원리는 변하지 않았습니다.<br>
+<img src="https://user-images.githubusercontent.com/37619106/136710144-351975c3-52c0-4da8-9419-466ff4abc9f0.PNG"><br>
+- 튜토리얼 메시지들은 모두 CSV파일로 저장을 했습니다.
+
+### TutorialNotify.h
+
+```c++
+UENUM(BlueprintType)
+enum class ENotifyType :uint8 
+{
+
+	E_None=0 UMETA(DisplayName = "None"),
+	E_AttackInput UMETA(DisplayName = "AttackInput"),
+	E_ChargeAttack UMETA(DisplayName = "ChargeAttack"),
+	E_Claymore UMETA(DisplayName = "Claymore"),
+	E_FireBallTrap UMETA(DisplayName = "FireBallTrap")
+    //생략
+}
+	
+UCLASS()
+class ESCAPEGAME_API ATutorialNotify : public AActor
+{
+protected:
+    UPROPERTY(BlueprintReadOnly, Category = "Data", meta = (AllowPrivateAccess = true))
+	TMap<ENotifyType, FName> SetOfTypesOfNotifications;
+	UPROPERTY(BlueprintReadWrite, EditInstanceOnly, Category = "Data", meta = (AllowPrivateAccess = true))
+	ENotifyType NotifyType;
+    UPROPERTY(BlueprintReadOnly, VisibleAnywhere, Category = "DataTable", meta = (AllowPrivateAccess = true))
+	class UDataTable* DT_Tutorial;
+
+};
+
+```
+메시지의 종류를 enum으로 정의한 후 Editor에서 어떤 것을 알려줄지 정할 수 있게 했습니다.
+
+### Tutorialnotify.cpp
+```c++
+void ATutorialNotify::OnOverlapBegin(AActor * OvelappedActor, AActor * OtherActor)
+{
+    Controller->ShowTutorialMessage((uint8)NotifyType);
+}
+```
+Player의 컨트롤러에 있는 Widget에게 어떤 메시지를 출력하는지 알려줍니다.
+
+### EGPlayerController.cpp
+```c++
+void AEGPlayerController::ShowTutorialMessage(uint8 TutorialMessage)
+{
+	auto tempData = DT_Tutorial->FindRow<FTutorialDataTable>(FName(*FString::FormatAsNumber(TutorialMessage)), FString(""));
+	if (!tempData)
+	{
+		EGLOG(Error, TEXT(" Data Load FAiled"));
+		return;
+	}
+}
+```
+CSV에서 해당되는 정보를 불러와서 Widget의 TEXT를 수정합니다.
 
 
 ## 어려웠던 점
-2안의 Gif를 이용한 방식 때문에 일어난 버그를 잡아내는 것이 가장 어려웠습니다. VS디버거로 디버깅을 할 때, 중단점이 없더라도 nullptr에 접근할 경우 중단되는 지점과 Callstack을 통해 추적할 수 있었습니다. 하지만 이 경우는 그 방법이 안 통했습니다. 그래서 소거법으로 
+2안의 Gif를 이용한 방식 때문에 일어난 버그를 잡아내는 것이 가장 어려웠습니다. VS디버거로 디버깅을 할 때, 중단점이 없더라도 nullptr에 접근할 경우 중단되는 지점과 Callstack을 통해 추적할 수 있었습니다. 하지만 이 경우는 그 방법이 안 통했습니다. 그래서 문제가 될만한 점을 찾기 위해 소거법으로 제거하면서 이 버그를 찾아내야 했습니다. 이상한 점은 PIE는 문제가 없지만 패키징을 하면 문제가 생겼던 점입니다. 이 점 때문에 더 혼란스러워서 찾아내는 데 오랜 시간이 걸렸습니다. 이 경험을 바탕으로 잘 모르는 플러그인은 사용하기 전에 꼭 내부 코드를 살펴봐야 한다는 교훈을 얻게 됐습니다. 
