@@ -12,7 +12,7 @@
  마우스의 버튼만을 이용하여 여러 액션을 표현할 수 있는 방식이기에 조작 난이도를 낮출 수 있습니다. 사용자의 피로도를 줄일 수 있기 때문에 이 방식을 채택하였습니다.   
 
  ### 일반 공격
- <휘두르는 사진>
+<img src="https://user-images.githubusercontent.com/37619106/136712087-0cc4e994-f8c3-4e37-bb3b-b0fd034e0958.gif" width="800" height="600"><br>
  공격 모션을 시작하면 무기 모델링에 씌워둔 Collision의 profile을 변경하여 무기에 닿는 모든 물체를 공격하게 만들었습니다.   
  플레이어의 공격 속도가 너무 느리고 무기에 닿아야 데미지를 입히는 핸디캡이 있기 때문에 그에 대한 보상으로 폭발을 추가하였습니다. 
  맞았다는 표시를 나타내는 Hit Effect를 Skill로서 활용하여 맞은 위치를 중심으로 폭발을 일으키게 했습니다.   
@@ -22,11 +22,11 @@
 
 스킬로서 활용 가능한 모션 3가지를 활용하여 만들었습니다. 
 <img src="https://user-images.githubusercontent.com/37619106/136711894-9639f2d0-34fb-46b5-a544-815b0ec5b196.gif" width="800" height="600"><br>
- - 첫 번째는 맞추기 힘든 칼을 고려한 공격입니다. 전방 2m를 스캔하여 탐지되는 Enemy Character들에 대해 고정 데미지를 입힙니다. 그리고 추가적으로 폭발 데미지까지 입히도록 만들었습니다. 
+ - 첫 번째는 맞추기 힘든 칼을 고려한 공격입니다. 전방 2m를 스캔하여 탐지되는 Enemy Character들에 대해 고정 데미지를 입힙니다. 그리고 추가적으로 폭발 데미지까지 입히도록 만들었습니다. <br>
  <img src="https://user-images.githubusercontent.com/37619106/136711893-33c660b1-ad37-431b-adfe-05b0d942b55d.gif" width="800" height="600"><br>
- - 두 번째는 버프를 구현하였습니다. 몽타주의 재생속도를 올려주어 일정 시간 동안 더 빠른 공격을 할 수 있게 만들어줬습니다. 
+ - 두 번째는 버프를 구현하였습니다. 몽타주의 재생속도를 올려주어 일정 시간 동안 더 빠른 공격을 할 수 있게 만들어줬습니다. <br>
  <img src="https://user-images.githubusercontent.com/37619106/136711995-66b31e93-f27a-4169-a044-d7320a50e4d6.gif" width="800" height="600"><br>
- - 세 번째는 자신의 주변에 대한 광역 공격입니다. 이 스킬을 쓰기 위해서는 일반 공격을 3회 실시해야 되기 때문에 주변을 스캔하여 Enemy Character들에게 강한 데미지를 줍니다.
+ - 세 번째는 자신의 주변에 대한 광역 공격입니다. 이 스킬을 쓰기 위해서는 일반 공격을 3회 실시해야 되기 때문에 주변을 스캔하여 Enemy Character들에게 강한 데미지를 줍니다.<br>
 
  ## Fury System
  <img src="https://user-images.githubusercontent.com/37619106/136711970-188a2bd2-fd53-43e0-87a3-b27fd2ae605d.gif" width="800" height="600"><br>
