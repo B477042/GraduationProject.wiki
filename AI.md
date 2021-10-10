@@ -54,7 +54,16 @@ BT가 시작되면 MP의 양부터 체크를 했습니다. MP가 50보다 적다
 패턴을 실행하지 못 하면 다시 패턴을 정하게 됩니다.<br>
 
 - Pattern 1
+<img src="https://user-images.githubusercontent.com/37619106/136708105-72977c3b-dcc7-402e-a398-dc69ee54520a.PNG"><br>
 
+- Pattern 2
+<img src="https://user-images.githubusercontent.com/37619106/136708107-b261343e-d323-4fa4-9592-4bca3e772322.PNG"><br>
+
+- Pattern 3
+<img src="https://user-images.githubusercontent.com/37619106/136708108-4ec6846a-5e05-4d43-83f3-082380865f70.PNG"><br>
+
+- Pattern 4
+<img src="https://user-images.githubusercontent.com/37619106/136708109-6d9d9633-f9cc-4423-bd45-8fca0797e997.PNG"><br>
 
 ## 구현시 어려웠던 점
 
