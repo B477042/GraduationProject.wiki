@@ -2,7 +2,7 @@
 플레이어를 구현할 때 집중했던 부분과 기획입니다. 
 
 ## Character Asset
-<사진>
+<img src="https://cdn1.epicgames.com/ue/product/Featured/ParagonKwang_featured-894x488-71e2dd384e6df6621574b4d1d585e287.png">
  파라곤의 Kwang이라는 캐릭터를 이용하였습니다.
 
 
