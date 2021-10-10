@@ -62,6 +62,11 @@ protected:
 ```c++
 void ATutorialNotify::OnOverlapBegin(AActor * OvelappedActor, AActor * OtherActor)
 {
+    auto Player = Cast<AEGPlayerCharacter>(OtherActor);
+	if (!Player)return;
+
+	auto Controller = Cast<AEGPlayerController>(Player->GetController());
+	if (!Controller)return;
     Controller->ShowTutorialMessage((uint8)NotifyType);
 }
 ```
