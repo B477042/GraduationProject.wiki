@@ -21,15 +21,15 @@
 ### 차지 공격
 
 스킬로서 활용 가능한 모션 3가지를 활용하여 만들었습니다. 
-<img src="https://user-images.githubusercontent.com/37619106/136711894-9639f2d0-34fb-46b5-a544-815b0ec5b196.gif"><br>
+<img src="https://user-images.githubusercontent.com/37619106/136711894-9639f2d0-34fb-46b5-a544-815b0ec5b196.gif" width="800" height="600"><br>
  - 첫 번째는 맞추기 힘든 칼을 고려한 공격입니다. 전방 2m를 스캔하여 탐지되는 Enemy Character들에 대해 고정 데미지를 입힙니다. 그리고 추가적으로 폭발 데미지까지 입히도록 만들었습니다. 
- <img src="https://user-images.githubusercontent.com/37619106/136711893-33c660b1-ad37-431b-adfe-05b0d942b55d.gif"><br>
+ <img src="https://user-images.githubusercontent.com/37619106/136711893-33c660b1-ad37-431b-adfe-05b0d942b55d.gif" width="800" height="600"><br>
  - 두 번째는 버프를 구현하였습니다. 몽타주의 재생속도를 올려주어 일정 시간 동안 더 빠른 공격을 할 수 있게 만들어줬습니다. 
-
+ <img src="https://user-images.githubusercontent.com/37619106/136711995-66b31e93-f27a-4169-a044-d7320a50e4d6.gif" width="800" height="600"><br>
  - 세 번째는 자신의 주변에 대한 광역 공격입니다. 이 스킬을 쓰기 위해서는 일반 공격을 3회 실시해야 되기 때문에 주변을 스캔하여 Enemy Character들에게 강한 데미지를 줍니다.
 
  ## Fury System
-<사용 gif>
+ <img src="https://user-images.githubusercontent.com/37619106/136711970-188a2bd2-fd53-43e0-87a3-b27fd2ae605d.gif" width="800" height="600"><br>
 이 게임에 원거리 공격을 하는 캐릭터가 많기 때문에 추가한 시스템입니다.
 피격 시 데미지에 비례하여 게이지가 올라가게 구현했습니다. 사용 시, 모든 게이지를 이용하여 스킬이 발동하게 됩니다.
 Player의 위치를 중심으로 10*10*3m 박스로 스캔을 하여 적이 있다면 데미지를 입게 만들었습니다.
