@@ -46,7 +46,7 @@ Attack 함수를 PureVirtual로 선언해서 Abstract class로 만들었습니�
 <br><br><br>
 
 #### AGurntCharacter::FireAttack()
-<구상할 때 만든 그림><br>
+<img src="https://user-images.githubusercontent.com/37619106/136736454-96404b31-ca11-44c1-b768-adf3853ff87e.png"><br>
 슈팅 게임을 플레이할 때 느꼈던 감과 '배틀필드4'에 대한 DICE의 발표에서 들었던 말을 조합했습니다.<br>
 조준을 한 지점으로 총알이 날아가는 방식이 아니라, 그 지점을 중심으로 임의의 범위만큼 총알이 흩어진다는 말이였습니다.<br>
 Grunt는 발사하기 전에 Target을 향해 몸을 돌립니다.<br>
