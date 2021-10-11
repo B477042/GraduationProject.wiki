@@ -14,4 +14,4 @@
   ## - [Skill&Container](https://github.com/B477042/GraduationProject/wiki/Skill&Container)
   ## - [Visual](https://github.com/B477042/GraduationProject/wiki/Visual)
   ## - [World & UI](https://github.com/B477042/GraduationProject/wiki/World&UI)
-  ## - [Path Guide](https://github.com/B477042/GraduationProject/wiki/PathGuide)
+  ## - [Path Guide](https://github.com/B477042/GraduationProject/wiki/Path-Guide)
