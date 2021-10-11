@@ -5,7 +5,7 @@
 <img src="https://user-images.githubusercontent.com/37619106/136647031-cc9d6c4d-832b-41e6-80cc-3643301c59ee.PNG"><br>
 - Ex) Stage1<br>
 라이트 복잡도를 낮추고 구조물들을 Stationary로 설정하여 라이팅에 대한 최적화를 진행했습니다.<br>
-구조물들을 Movable로 설정한 것과 차이가 느껴지지 않지만 성능 향상에 큰 도움이 됐습니다.<br>
+구조물들을 Movable로 설정한 것과 차이가 느껴지지 않고 성능 향상에 큰 도움이 됐습니다.<br>
 
 ## Material
 Material을 만드는 것을 공부하고 있는 중이라 제가 직접 만든 Material은 적었습니다.<br>
