@@ -74,7 +74,7 @@ if (!Start)
 		return;
 	}
 
-}
+
 
 
 ```
@@ -191,6 +191,7 @@ F,G,H 카운트의 계산의 기준은 객체의 좌표 벡터 값으로 했습�
 	//골 노드를 찾았다면 경로들을 활성화 시켜준다
 	if (GoalNode.IsValid())
 		ShowPath(EPathTarget::Gate);
+}
 ```
 
 정렬된 순서대로 ToVisitNodes에 넣어줍니다. <br>
