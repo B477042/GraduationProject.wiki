@@ -36,8 +36,8 @@
 
 <img src="https://user-images.githubusercontent.com/37619106/136732132-6660d4c7-c547-475f-9dc4-367a59437ca6.PNG"><br>
 메인 스테이지가 될 레벨이기 때문에 규모를 크게 만들었습니다. 수직 움직임이 증가하고 Stage1과 다른 지형들을 볼 수 있게 했습니다.
-
 <br>
+
 ## Boss Stage
 <img src="https://user-images.githubusercontent.com/37619106/136732137-3711e270-3a7d-420b-998a-dd9f3dd582ca.PNG"><br>
 지구를 눈 앞에 두고 달에 불시착한 레벨입니다. <br> 달에서 지구를 바라보는 것처럼 지구만 자전하게 만들었습니다
