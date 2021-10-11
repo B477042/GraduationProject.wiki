@@ -5,6 +5,7 @@
 ## Old Stage 1
 <img src="https://user-images.githubusercontent.com/37619106/136732138-a811cc53-0cac-4e94-8a71-bdde6971ac7b.PNG"><br>
 기존의 Stage 1은 튜토리얼 목적으로서 부적절할 정도의 규모를 가진 레벨이였습니다. 너무 큰 레벨이기 때문에 튜토리얼의 시간이 길어져서 새롭게 Stage1을 만들게 됐습니다.<br>
+
 ## Stage 1
 <img src="https://user-images.githubusercontent.com/37619106/136732139-cc250cf0-d60e-46cc-8175-899323ee1fed.PNG"><br>
 
@@ -18,8 +19,8 @@
 <br>
 <img src="https://user-images.githubusercontent.com/37619106/136732134-1034d0fc-df76-4106-b1ee-989b508834d8.PNG"><br>
 기존의 Stage1의 절반 수준으로 규모를 줄였습니다. 이로 인해 단축된 시간은 1분이 넘었습니다.
-
 <br>
+
 ## Stage 2
 <img src="https://user-images.githubusercontent.com/37619106/136732126-55dc16a6-78a6-42f7-9491-16821b0040f6.PNG"><br>
 <br>
@@ -47,12 +48,14 @@
 베터리 이미지를 사용하는 이유는 플레이어의 캐릭터가 로봇이라는 점을 기억해줬으면 좋겠다는 의도로 넣었습니다.<br>
 디자인을 좀 잘 보이게 하고 싶어서 여러 번 배치를 바꿨지만, 제가 생각할 수 있는 디자인으로서 이 디자인이 최선입니다.
 <br>
+
 ## Dead
 <img src="https://user-images.githubusercontent.com/37619106/136732677-709f6261-ed4e-41ec-bb89-2b833b4e4638.PNG"><br>
 죽었을 경우 Save Slot을 불러들여 다시 시작하거나 Main으로 나갈 수 있게 했습니다.
 아직 Save slot이 생성되지 않았다면 표시되지 않게 했습니다.
 
 <br>
+
 ## Options
 <img src="https://user-images.githubusercontent.com/37619106/136732678-37a60db4-2ae7-4653-ad15-e71a75973c37.PNG"><br>
 사운드와 해상도를 조절할 수 있게 했습니다.
