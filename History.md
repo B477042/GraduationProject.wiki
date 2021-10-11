@@ -188,18 +188,18 @@
 > 주요 목표   
 >   - 최종 수정 작업
 > 내용  
-> 시네마틱 추가
-> Fury System 추가
-> 입력제어와 플레이어의 액션 추가
-> 시간 관리를 담당하는 LimitTimerComponent 추가
-> 라이팅 조절 및 UI에 추가적인 정보 추가
-> Gunner의 재구성 : 모델링 교체, 무기 교체, 총알 버그 수정
-> Enemy의 Ai Perception 버그 수정 및 감각 추가
-> Cardkey 버그 수정
-> 경험치 버그 수정
-> Stamina System 개편 : Stat Component에서 분리해서 독립된 Component로
-> 사망시 UI 추가 : 세이브 정보가 보이게
-> 캐릭터들의 애니메이션에 Particle 추가
+> - 시네마틱 추가
+> - Fury System 추가
+> - 입력제어와 플레이어의 액션 추가
+> - 시간 관리를 담당하는 LimitTimerComponent 추가
+> - 라이팅 조절 및 UI에 추가적인 정보 추가
+> - Gunner의 재구성 : 모델링 교체, 무기 교체, 총알 버그 수정
+>  -Enemy의 Ai Perception 버그 수정 및 감각 추가
+> - Cardkey 버그 수정
+> - 경험치 버그 수정
+> - Stamina System 개편 : Stat Component에서 분리해서 독립된 Component로
+> - 사망시 UI 추가 : 세이브 정보가 보이게
+> - 캐릭터들의 애니메이션에 Particle 추가
 > Stage 1을 교체 : 기존의 스테이지가 너무 시간이 오래 걸렸습니다.
 > Gif 튜토리얼로 인한 버그로 튜토리얼을 수정
 ---
