@@ -57,6 +57,7 @@ BTが始まればMPの量からチェックしました。 MPが50より少な�
 <img src="https://user-images.githubusercontent.com/37619106/136708105-72977c3b-dcc7-402e-a398-dc69ee54520a.PNG"><br>
 - プレーヤーを直接追撃します。<br>
 Teleportを中心とするキャラクターですが、簡単なパターンが出る可能性があるようにしました。
+- ボスステージのレベルデザインを変更したため、うまく作動していないので除外することになりました。
 
 - Pattern 2 : Teleport + Thunder
 <img src="https://user-images.githubusercontent.com/37619106/136708107-b261343e-d323-4fa4-9592-4bca3e772322.PNG"><br>
