@@ -56,7 +56,7 @@ BT가 시작되면 MP의 양부터 체크를 했습니다. MP가 50보다 적다
 - Pattern 1 : 추격하며 Fire ball
 <img src="https://user-images.githubusercontent.com/37619106/136708105-72977c3b-dcc7-402e-a398-dc69ee54520a.PNG"><br>
 - 직접 플레이어를 추격합니다.<br>
-Teleport를 중심으로 하는 캐릭터지만, 쉬운 패턴이 거릴 수 있게 의도했습니다.
+Teleport를 중심으로 하는 캐릭터지만, 쉬운 패턴이 걸릴 수 있게 의도했습니다.
 
 - Pattern 2 : Teleport + Thunder
 <img src="https://user-images.githubusercontent.com/37619106/136708107-b261343e-d323-4fa4-9592-4bca3e772322.PNG"><br>
