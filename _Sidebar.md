@@ -9,3 +9,4 @@
 ## [UML [J]](https://github.com/B477042/GraduationProject/wiki/jpnUML)
 ## [History [J]](https://github.com/B477042/GraduationProject/wiki/jpnHistory)
 ## [Planning & Implementaion [J] ](https://github.com/B477042/GraduationProject/wiki/jpnPlanning-&-Implementation)
+# [BGM](https://github.com/B477042/GraduationProject/wiki/BGM)
